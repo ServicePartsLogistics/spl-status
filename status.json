@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "generated": "2026-12-12T20:17:45Z",
+  "overall": "operational",
+  "headline": "All SPL services are working normally.",
+  "components": [
+    {
+      "id": "website",
+      "name": "Website",
+      "state": "operational",
+      "since": null
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "state": "operational",
+      "since": null
+    },
+    {
+      "id": "ordering",
+      "name": "Ordering and quotes",
+      "state": "operational",
+      "since": null
+    },
+    {
+      "id": "email",
+      "name": "Email to SPL",
+      "state": "operational",
+      "since": null
+    }
+  ]
+}
